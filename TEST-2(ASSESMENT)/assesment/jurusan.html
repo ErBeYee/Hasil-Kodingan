@@ -46,6 +46,7 @@
     <link rel="shortcut icon" href="../tmpl/assets/images/favicon.ico" />
   </head>
   <body>
+
     <div class="container-scroller">
       <nav
         class="navbar default-layout col-lg-12 col-12 p-0 fixed-top d-flex flex-row"
@@ -113,7 +114,7 @@
             <div class="col-lg-12 grid-margin stretch-card mt-3">
               <div class="card">
                 <div class="card-body">
-                  <h4>Data Jurusan</h4>
+                  <h5 class="mb-4" style="font-weight: bold;">Data Jurusan</h5>
                   <table class="table table-striped">
                     <thead>
                       <tr>
@@ -124,9 +125,9 @@
                         <th></th>
                       </tr>
                     </thead>
-                    <tbody></tbody>
+                    <tbody id="dtaJrsan"></tbody>
                   </table>
-                  <p>Total Data:</p>
+                  <p class="mt-4 text-small">Total Data: <span id="ttol"></span></p>
                 </div>
               </div>
             </div>
@@ -166,5 +167,6 @@
       src="../tmpl/assets/js/shared/jquery.cookie.js"
       type="text/javascript"
     ></script>
+    <script src="../js/optjur.js"></script>
   </body>
 </html>
