@@ -63,7 +63,7 @@
 
         <div class="navbar-menu-wrapper">
           <div class="col-md-12 d-flex justify-content-end mt-3">
-            <button class="btn btn-danger submit-btn btn-block w-auto h-50">
+            <button onclick="logout()" class="btn btn-danger submit-btn btn-block w-auto h-50">
               Logout
               <i class="fa-sharp fa-solid fa-arrow-right-from-bracket"></i>
             </button>
@@ -116,10 +116,10 @@
                   style="background-color: #60b85c; height: 200px"
                   class="p-5"
                 >
-                  <h1 class="text-white" style="font-size: 60px" id="jmlhSiswa">
-                  <i class="fa-brands fa-square-github text-white"></i> 
-                  </h1>
-                  <div class="row text-white mt-3">
+                  <h3 class="text-white" style="font-size: 40px; font-weight: bold;">
+                  <i class="fa-brands fa-square-github text-white"></i> <span id="jmlhSiswa"></span>
+                  </h3>
+                  <div class="row text-white mt-4">
                     <div class="col-md-6 d-flex justify-content-between">
                       <h4 style="font-weight: bold">Data Mahasiswa</h4>
                     </div>
@@ -143,10 +143,10 @@
                   style="background-color: #1d099e; height: 200px"
                   class="p-5"
                 >
-                  <h1 class="text-white" style="font-size: 60px" id="jmlhJurusan">
-                    <i class="fa-brands fa-square-xing text-white"></i>
-                  </h1>
-                  <div class="row text-white mt-3">
+                  <h3 class="text-white" style="font-size: 40px; font-weight: bold;" >
+                    <i class="fa-brands fa-square-xing text-white"></i> <span id="jmlhJurusan"></span>
+                  </h3>
+                  <div class="row text-white mt-4">
                     <div class="col-md-6 d-flex justify-content-between">
                       <h4 style="font-weight: bold">Data Jurusan</h4>
                     </div>
@@ -224,5 +224,7 @@
       type="text/javascript"
     ></script>
     <script src="../js/input.js"></script>
+    <script src="../js/optjur.js"></script>
+    <script src="../js/login.js"></script>
   </body>
 </html>

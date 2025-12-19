@@ -58,7 +58,13 @@ if (sumJurs)
   sumJurs.innerText += `
   ${jursan.length}
   `;
-  
+
+const sumJurs2 = document.getElementById("jmlhJurusan");
+if (sumJurs2)
+  sumJurs2.innerHTML = `
+  ${jursan.length}
+  `;
+
 document.addEventListener("DOMContentLoaded", () => {
   tampilkanJurusan();
   tampiloutput();
